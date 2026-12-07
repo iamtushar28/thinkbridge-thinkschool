@@ -1,0 +1,12 @@
+# .NET build output
+**/bin/
+**/obj/
+**/node_modules/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# NuGet packages (when restored locally)
+**/packages/
