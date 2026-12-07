@@ -4,7 +4,7 @@
 
 ## Overview
 
-This project focuses on refactoring a deliberately poorly designed legacy ASP.NET Core Web API controller into a cleaner, maintainable, and testable architecture.
+This project focuses on refactoring a deliberately poorly designed legacy ASP.NET Core Web API controller into a cleaner, maintainable and testable architecture.
 
 The original implementation contained business logic, database operations, validation, and HTTP response handling inside one large controller action.
 
