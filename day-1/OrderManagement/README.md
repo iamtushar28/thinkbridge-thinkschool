@@ -51,7 +51,6 @@ OrderManagement/
 ├── OrderManagement.Tests/
 │   ├── UnitTests/
 │   │   ├── OrderServiceTests.cs
-│   │   └── LegacyOrderControllerTests.cs
 │   │
 │   └── IntegrationTests/
 │       ├── CustomWebApplicationFactory.cs
