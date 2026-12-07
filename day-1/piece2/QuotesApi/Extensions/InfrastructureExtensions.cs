@@ -18,6 +18,7 @@ public static class InfrastructureExtensions
             options.UseSqlite(connectionString));
 
         services.AddScoped<IQuoteRepository, QuoteRepository>();
+        services.AddScoped<ICollectionRepository, CollectionRepository>();
 
         return services;
     }

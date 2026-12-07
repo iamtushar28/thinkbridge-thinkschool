@@ -31,5 +31,6 @@ app.UseSwaggerUI();
 
 // Endpoints
 app.MapQuoteEndpoints();
+app.MapCollectionEndpoints();
 
 app.Run();
